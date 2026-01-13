@@ -34,6 +34,7 @@ y_pred_linear = linear_model.predict(X_test)
 r2_linear = r2_score(y_test, y_pred_linear)
 
 print("\nწრფივი რეგრესია:")
+print("ფასი კვადრატულ მეტრზე:", round(linear_model.coef_[0], 2))
 print("ეფექტურობა:", round(r2_linear, 3))
 
 # მრავლობითი რეგრესია. ფასის ცვალებადობა ფართის და ოთახების მიხედვით
@@ -51,6 +52,8 @@ y_pred_multi = multi_model.predict(X_test)
 r2_multi = r2_score(y_test, y_pred_multi)
 
 print("\nმრავლობითი რეგრესია:")
+print("ფასი კვადრატულ მეტრზე:", round(multi_model.coef_[0], 2))
+print("ფასი ოთახზე:", round(multi_model.coef_[1], 2))
 print("ეფექტურობა:", round(r2_multi, 3))
 
 # დამატებითი ფუნქციონალი მოდელების შედარება
